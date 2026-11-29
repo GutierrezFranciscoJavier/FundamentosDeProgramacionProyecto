@@ -5,8 +5,8 @@ import math
 # Variables
 SEPARADOR = '---------------------------'
 
-# funciones
-def disenio(texto, signo, tiempo):
+# Funciones
+def disenio(texto, simbolo, tiempo):
 
     """
     texto: Una cadena de texto que varia entre funciones para mostrarlo en la
@@ -20,11 +20,11 @@ def disenio(texto, signo, tiempo):
     Utiliza time para que, dado un texto y un tiempo, muestre un simbolo
     uno tras otro en una misma linea (a modo de "pantalla de carga").
 
-    Devuelve: La cadena texto con los signos siendo agregados con el tiempo
+    Devuelve: La cadena texto con los simbolos siendo agregados con el tiempo
     """
 
     for vueltas in range(6):
-        print(texto+(signo*vueltas), end='\r')
+        print(texto+(simbolo*vueltas), end='\r')
         operacion = (tiempo*vueltas)/0.89
         time.sleep(operacion)
 
@@ -289,6 +289,7 @@ def desv_estandar():
     desviacion_estandar = math.sqrt(varianza_inventario)
 
     return f'{desviacion_estandar:.4f}'
+
 
 def calculos(cantidad):
 
